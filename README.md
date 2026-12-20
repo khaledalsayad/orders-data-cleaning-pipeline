@@ -72,4 +72,16 @@ python-project/
    ```bash
    python src/main.py
    ```
+
+## Sample Execution Report
+
+```text
+========================================
+ETL Pipeline Execution Report:
+Rows before cleaning : 294
+Rows after cleaning  : 288
+Total rows removed   : 6
+========================================
+```
+
 # orders-data-cleaning-pipeline
